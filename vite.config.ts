@@ -36,7 +36,9 @@ export default defineConfig(() => {
     },
     build: {
       rollupOptions: {
-        input: path.resolve(rootDir, 'index.html'),
+        input: {
+          main: path.resolve(rootDir, 'index.html'),
+        },
       },
     },
     server: {
